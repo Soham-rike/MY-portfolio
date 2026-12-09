@@ -25,7 +25,7 @@ python3 -m http.server 8080
 npx serve .
 ```
 
-Then open http://localhost:8080.
+Then open [http://localhost:8080.](https://sohamdev.netlify.app/)
 
 ## Editing tips
 
